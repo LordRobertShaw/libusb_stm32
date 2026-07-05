@@ -62,8 +62,34 @@
 
 /**\name CCID Error codes
  * @{ */
-#define CCID_ERROR_NOERROR          0
-#define CCID_ERROR_SLOTNOTFOUND     5
+#define CCID_ERROR_NOERROR                      0x00
+#define CCID_ERROR_CMD_NOT_SUPPORTED            0x01
+#define CCID_ERROR_BAD_LENGTH                   0x02
+#define CCID_ERROR_BAD_SLOT                     0x03
+#define CCID_ERROR_BAD_POWERSELECT              0x04
+#define CCID_ERROR_SLOTNOTFOUND                 0x05
+#define CCID_ERROR_BAD_PROTOCOLNUM              0x07
+#define CCID_ERROR_BAD_CLOCKCOMMAND             0x08
+#define CCID_ERROR_BAD_ABRFU_3B                 0x0A
+#define CCID_ERROR_BAD_BMCHANGES                0x0B
+#define CCID_ERROR_BAD_BFUNCTION_MECHANICAL     0x0C
+#define CCID_ERROR_BAD_ABRFU_2B                 0x0D
+#define CCID_ERROR_BAD_LEVELPARAMETER           0x0E
+#define CCID_ERROR_CMD_SLOT_BUSY                0xE0
+#define CCID_ERROR_PIN_CANCELLED                0xEF
+#define CCID_ERROR_PIN_TIMEOUT                  0xF0
+#define CCID_ERROR_BUSY_WITH_AUTO_SEQUENCE      0xF2
+#define CCID_ERROR_DEACTIVATED_PROTOCOL         0xF3
+#define CCID_ERROR_PROCEDURE_BYTE_CONFLICT      0xF4
+#define CCID_ERROR_ICC_CLASS_NOT_SUPPORTED      0xF5
+#define CCID_ERROR_ICC_PROTOCOL_NOT_SUPPORTED   0xF6
+#define CCID_ERROR_BAD_ATR_TCK                  0xF7
+#define CCID_ERROR_BAD_ATR_TS                   0xF8
+#define CCID_ERROR_HW_ERROR                     0xFB
+#define CCID_ERROR_XFR_OVERRUN                  0xFC
+#define CCID_ERROR_XFR_PARITY_ERROR             0xFD
+#define CCID_ERROR_ICC_MUTE                     0xFE
+#define CCID_ERROR_CMD_ABORTED                  0xFF
 /** @} */
 
 /**\name USB CCID class-specific requests
